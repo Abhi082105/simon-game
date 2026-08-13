@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+h3 {
+    margin: 10px 0;
+}
+
+/* Start button */
+
+#startBtn {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#startBtn:hover {
+    background-color: #333;
+}
+
+/* Game buttons */
+
+.btn {
+    width: clamp(120px, 20vw, 200px);
+    height: clamp(120px, 20vw, 200px);
+
+    border-radius: 20%;
+    border: 10px solid black;
+
+    margin: clamp(10px, 2vw, 40px);
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.line-one,
+.line-two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.yellow {
+    background-color: #f99b45;
+}
+
+.red {
+    background-color: #d95980;
+}
+
+.purple {
+    background-color: #819ff9;
+}
+
+.green {
+    background-color: #63aac0;
+}
+
+.flash {
+    background-color: white;
+}
+
+.userflash {
+    background-color: black;
+    color: white;
+}
+
+.game-over {
+    background-color: red;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    #startBtn {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .btn {
+        width: 38vw;
+        height: 38vw;
+        max-width: 160px;
+        max-height: 160px;
+
+        border-width: 7px;
+        margin: 10px;
+    }
+
+}
